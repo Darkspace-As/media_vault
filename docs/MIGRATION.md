@@ -88,3 +88,7 @@
 | `image/eae443081cc097fe6425eb06a2a50db133de94c3862836a6ded7d07d227ecd38/20250604/4e545eed22bd467c9aeb508fa6915ff4.jpg` | [assets/images/2025/06/20250604-dd0e4284d2.jpg](../assets/images/2025/06/20250604-dd0e4284d2.jpg) | `dd0e4284d253437da208323f9367a2b8b720be65` | 56824 |
 | `image/ef44516225dd00c7ba28edcb3f4b6eaa5cb4cd75f4f0969fe1c983ac852670d6/20250604/f35e0cdd3c9448aaad17ad39ad54d16e.jpg` | [assets/images/2025/06/20250604-333fd3f812.jpg](../assets/images/2025/06/20250604-333fd3f812.jpg) | `333fd3f8127f29764482b4addfeb76c4b1ff32b4` | 26720 |
 | `image/杂/PicHoroValidate.jpeg` | [assets/inbox/undated/pic-horo-validate-c1ba27a83d.jpeg](../assets/inbox/undated/pic-horo-validate-c1ba27a83d.jpeg) | `c1ba27a83d709e289c35f8765ae39bb02811f55e` | 20672 |
+
+## 历史说明目录更名
+
+原 `image/` 说明目录已更名为 [`legacy_images/`](../legacy_images/)，仅保留迁移说明。上表原路径为真实历史记录，不作替换；所有媒体新路径不变。

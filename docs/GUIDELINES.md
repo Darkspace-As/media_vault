@@ -15,10 +15,10 @@
 | assets/animations/ | 普通 GIF 动图 | YYYY/MM/ |
 | assets/videos/ | 小型视频 | YYYY/MM/ |
 | assets/inbox/ | 暂未确认用途或日期的文件 | 新上传按 YYYY/MM/，无可靠日期放 undated/ |
-| image/ | 旧路径迁移说明 | 不再上传 |
+| legacy_images/ | 旧路径迁移说明 | 不再上传 |
 | docs/ | 管理文档 | 规范、索引、迁移清单与重复记录 |
 
-优先按用途分类，再按时间归档。项目截图归 projects，而不是 screenshots；笔记插图归 notes。用途不明时不要凭文件名猜测具体主题。目录与文件采用小写英文、数字、短横线；年月用四位年份和两位月份。
+优先按用途分类，再按时间归档。项目截图归 projects，而不是 screenshots；笔记插图归 notes。用途不明时不要凭文件名猜测具体主题。目录与文件采用小写英文、数字、短横线（历史说明目录 legacy_images/ 例外）；年月用四位年份和两位月份。
 
 ## 文件命名
 

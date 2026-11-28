@@ -34,7 +34,7 @@ Media Vault 是基于 GitHub 的个人图床与静态媒体资源仓库，用于
 | [animations](assets/animations/) | GIF 动图 |
 | [videos](assets/videos/) | 小型视频 |
 | [inbox](assets/inbox/) | 待分类或日期未知资源 |
-| [image](image/) | 旧图床迁移说明，不再上传 |
+| [legacy_images](legacy_images/) | 旧图床迁移说明，不再上传 |
 | [docs](docs/) | 管理规范及索引 |
 
 ## 上传规则
@@ -70,7 +70,7 @@ HTML 示例：
 | [MIGRATION.md](docs/MIGRATION.md) | 旧路径到新路径、文件哈希和迁移记录 |
 | [DUPLICATES.md](docs/DUPLICATES.md) | 重复内容记录，原件保留 |
 
-仓库已更名为 media_vault，并迁移旧 image/ 资源。旧链接可能失效，请更新上传工具的仓库名及目录配置。GitHub 访问表现取决于网络和平台。
+仓库已更名为 media_vault，并将原 image/ 媒体迁移至 assets/；旧目录说明现位于 legacy_images/。旧链接可能失效，请更新上传工具的仓库名及目录配置。GitHub 访问表现取决于网络和平台。
 
 ## 隐私与版权
 
