@@ -1,6 +1,6 @@
 <div align="center">
 
-# Media Vault
+# Image Vault
 
 **个人图床与媒体资源仓库**
 
@@ -19,7 +19,7 @@ Personal Image Hosting & Media Archive
 
 ## 仓库介绍
 
-Media Vault 是一个基于 GitHub 的个人图床与静态媒体资源仓库，用于统一保存、整理和引用图片及其他媒体文件。
+Image Vault 是一个基于 GitHub 的个人图床与静态媒体资源仓库，用于统一保存、整理和引用图片及其他媒体文件。
 
 主要用途：
 
@@ -33,7 +33,7 @@ Media Vault 是一个基于 GitHub 的个人图床与静态媒体资源仓库，
 ## 资源目录
 
 ```text
-imagebed/
+image_vault/
 ├── image/
 │   ├── 图片及媒体文件
 │   ├── 按标识及日期组织的历史目录
@@ -52,7 +52,7 @@ imagebed/
 在 GitHub 中找到目标文件，使用 Raw 或复制原始文件链接功能获取地址。当前仓库的链接格式为：
 
 ```text
-https://raw.githubusercontent.com/Darkspace-As/imagebed/main/<文件路径>
+https://raw.githubusercontent.com/Darkspace-As/image_vault/main/<文件路径>
 ```
 
 请将占位符替换为真实路径，例如 `image/your-image.jpg`（仅为示例，不代表实际存在的文件）。包含空格或非 ASCII 字符的路径应进行正确的 URL 编码。
@@ -60,13 +60,13 @@ https://raw.githubusercontent.com/Darkspace-As/imagebed/main/<文件路径>
 ### Markdown
 
 ```markdown
-![图片说明](https://raw.githubusercontent.com/Darkspace-As/imagebed/main/image/your-image.jpg)
+![图片说明](https://raw.githubusercontent.com/Darkspace-As/image_vault/main/image/your-image.jpg)
 ```
 
 ### HTML
 
 ```html
-<img src="https://raw.githubusercontent.com/Darkspace-As/imagebed/main/image/your-image.jpg" alt="图片说明" width="600">
+<img src="https://raw.githubusercontent.com/Darkspace-As/image_vault/main/image/your-image.jpg" alt="图片说明" width="600">
 ```
 
 以上仅展示引用格式。图片链接的访问与加载表现取决于 GitHub 服务、网络环境和使用平台。
@@ -76,7 +76,7 @@ https://raw.githubusercontent.com/Darkspace-As/imagebed/main/<文件路径>
 - 新增文件建议采用具有唯一性的文件名，避免覆盖已经引用的资源。
 - 不随意移动、重命名或删除已被外部文档使用的文件。
 - 上传前适当压缩图片，避免将大型媒体文件作为日常图床资源。
-- 需要更换仓库名称时，先核查并迁移已有的 Raw 链接及第三方图床配置，不依赖自动重定向。
+- 仓库已由 `imagebed` 更名为 `image_vault`。请将历史 Raw 链接及第三方图床上传配置中的仓库名称同步更新，不依赖自动重定向。
 - GitHub 是代码托管平台，本仓库不提供商业图床或 CDN 的可用性承诺。
 
 ## 隐私与版权
@@ -89,7 +89,7 @@ https://raw.githubusercontent.com/Darkspace-As/imagebed/main/<文件路径>
 
 <div align="center">
 
-**Media Vault**
+**Image Vault**
 
 Store · Organize · Reference
 
