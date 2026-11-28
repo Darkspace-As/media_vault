@@ -1,6 +1,6 @@
 <div align="center">
 
-# Image Vault
+# Media Vault
 
 **个人图床与媒体资源仓库**
 
@@ -9,9 +9,8 @@ Personal Image Hosting & Media Archive
 ![Storage](https://img.shields.io/badge/Storage-GitHub-181717?style=flat-square&logo=github)
 ![Media](https://img.shields.io/badge/Media-Images%20%26%20Videos-64748B?style=flat-square)
 ![Branch](https://img.shields.io/badge/Branch-main-3478F6?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Active%20Archive-64748B?style=flat-square)
 
-[仓库介绍](#仓库介绍) · [资源目录](#资源目录) · [引用方式](#引用方式) · [使用说明](#使用说明)
+[资源目录](#资源目录) · [上传规范](docs/GUIDELINES.md) · [资源索引](docs/INDEX.md) · [引用方式](#引用方式)
 
 </div>
 
@@ -19,77 +18,69 @@ Personal Image Hosting & Media Archive
 
 ## 仓库介绍
 
-Image Vault 是一个基于 GitHub 的个人图床与静态媒体资源仓库，用于统一保存、整理和引用图片及其他媒体文件。
-
-主要用途：
-
-- 博客、笔记和 Markdown 文档的图片引用。
-- GitHub 项目 README、说明文档及界面截图。
-- 个人图片、动图及视频资源归档。
-- 通过 Git 记录资源变更，维护长期可复用的媒体链接。
-
-本仓库仅作为资源存储使用，不包含独立图床应用、上传服务或自建 CDN。
+Media Vault 是基于 GitHub 的个人图床与静态媒体资源仓库，用于保存、整理和引用图片、动图、视频以及笔记和项目配图。不是独立图床应用或商业 CDN。
 
 ## 资源目录
 
-```text
-image_vault/
-├── image/
-│   ├── 图片及媒体文件
-│   ├── 按标识及日期组织的历史目录
-│   └── 杂/                  # 其他分类资源
-└── README.md
-```
+| 目录 | 存放内容 |
+| --- | --- |
+| [notes](assets/notes/) | Obsidian 笔记与文章配图 |
+| [projects](assets/projects/) | 开发项目 Logo、截图、封面，按项目分类 |
+| [screenshots](assets/screenshots/) | 日常截图，按年月分类 |
+| [images](assets/images/) | 普通图片，按年月分类 |
+| [wallpapers](assets/wallpapers/) | 壁纸 |
+| [icons](assets/icons/) | 图标 |
+| [avatars](assets/avatars/) | 头像 |
+| [animations](assets/animations/) | GIF 动图 |
+| [videos](assets/videos/) | 小型视频 |
+| [inbox](assets/inbox/) | 待分类或日期未知资源 |
+| [image](image/) | 旧图床迁移说明，不再上传 |
+| [docs](docs/) | 管理规范及索引 |
 
-当前仓库包含 JPG、JPEG、WebP、GIF 和 MP4 等格式。已有文件名及目录结构保持不变，以避免影响历史引用。
+## 上传规则
 
-[浏览资源目录](image/)
+优先用途分类，其次按时间归档。普通图床默认路径为 `assets/images/YYYY/MM/`；自动命名建议 `YYYYMMDD-HHmmss-随机字符.ext`。项目资料按项目名称分类，不随意修改已经引用的文件路径。完整规则见 [GUIDELINES.md](docs/GUIDELINES.md)。
 
 ## 引用方式
 
-### 原始文件链接
-
-在 GitHub 中找到目标文件，使用 Raw 或复制原始文件链接功能获取地址。当前仓库的链接格式为：
+Raw 链接格式：
 
 ```text
-https://raw.githubusercontent.com/Darkspace-As/image_vault/main/<文件路径>
+https://raw.githubusercontent.com/Darkspace-As/media_vault/main/<文件路径>
 ```
 
-请将占位符替换为真实路径，例如 `image/your-image.jpg`（仅为示例，不代表实际存在的文件）。包含空格或非 ASCII 字符的路径应进行正确的 URL 编码。
-
-### Markdown
+Markdown 示例（仅为示例，不代表文件实际存在）：
 
 ```markdown
-![图片说明](https://raw.githubusercontent.com/Darkspace-As/image_vault/main/image/your-image.jpg)
+![图片说明](https://raw.githubusercontent.com/Darkspace-As/media_vault/main/assets/images/2026/11/your-image.jpg)
 ```
 
-### HTML
+HTML 示例：
 
 ```html
-<img src="https://raw.githubusercontent.com/Darkspace-As/image_vault/main/image/your-image.jpg" alt="图片说明" width="600">
+<img src="https://raw.githubusercontent.com/Darkspace-As/media_vault/main/assets/images/2026/11/your-image.jpg" alt="图片说明" width="600">
 ```
 
-以上仅展示引用格式。图片链接的访问与加载表现取决于 GitHub 服务、网络环境和使用平台。
+## 管理文档
 
-## 使用说明
+| 文档 | 用途 |
+| --- | --- |
+| [GUIDELINES.md](docs/GUIDELINES.md) | 文件夹用途、命名与上传流程 |
+| [INDEX.md](docs/INDEX.md) | 资源分类统计（迁移时快照） |
+| [MIGRATION.md](docs/MIGRATION.md) | 旧路径到新路径、文件哈希和迁移记录 |
+| [DUPLICATES.md](docs/DUPLICATES.md) | 重复内容记录，原件保留 |
 
-- 新增文件建议采用具有唯一性的文件名，避免覆盖已经引用的资源。
-- 不随意移动、重命名或删除已被外部文档使用的文件。
-- 上传前适当压缩图片，避免将大型媒体文件作为日常图床资源。
-- 仓库已由 `imagebed` 更名为 `image_vault`。请将历史 Raw 链接及第三方图床上传配置中的仓库名称同步更新，不依赖自动重定向。
-- GitHub 是代码托管平台，本仓库不提供商业图床或 CDN 的可用性承诺。
+仓库已更名为 media_vault，并迁移旧 image/ 资源。旧链接可能失效，请更新上传工具的仓库名及目录配置。GitHub 访问表现取决于网络和平台。
 
 ## 隐私与版权
 
-本仓库为公开仓库，上传的文件及其历史版本可能被他人访问。请勿上传账号凭据、私人证件、敏感截图或不应公开的个人信息。
-
-媒体文件的相关权利归各自权利人所有。公开存储不代表授权他人自由复制、传播或商用。
+仓库公开，请勿上传私人证件、敏感信息或凭据。媒体权利归各权利人所有；公开存储不代表自由传播或商用授权。
 
 ---
 
 <div align="center">
 
-**Image Vault**
+**Media Vault**
 
 Store · Organize · Reference
 
